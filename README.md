@@ -1,4 +1,5 @@
 # repopack-lite
+[![DOI](https://zenodo.org)](https://doi.org)
 
 A zero-dependency Python CLI that packs any local repository into a single, structured Markdown file ready for LLM prompts—complete with directory tree, `.gitignore` filtering, binary skipping, and token estimation.
 
