@@ -32,3 +32,5 @@ Pack a specific project with a custom output file and size cap:
 ```bash
 repopack ./my-project -o prompt.md --max-kb 250
 ```
+---
+*Developed by [Yakos-kiz](https://github.com/Yakos-kiz).*
