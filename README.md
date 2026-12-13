@@ -8,13 +8,13 @@ A zero-dependency Python CLI that packs any local repository into a single, stru
 Install directly from GitHub using `pipx` or `pip`:
 
 ```bash
-pipx install git+https://github.com
+pipx install git+https://github.com/Yakos-kiz/repopack-lite.git
 ```
 
 Or clone and install locally:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/Yakos-kiz/repopack-lite.git
 cd repopack-lite
 pip install .
 ```
